@@ -1,2 +1,2 @@
 # kali-linux
-basics of kali
+basics of kali commands
